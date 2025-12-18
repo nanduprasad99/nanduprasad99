@@ -7,8 +7,8 @@
 ## 🛠 Skills
 - **Languages:** Java
 - **Frameworks:** Spring Boot, JPA
-- **Databases:** MySQL / H2
-- **Tools:** Git, VS Code / IntelliJ
+- **Databases:** MySQL 
+- **Tools:** Git, VS Code / Ecplise
 
 ## 📌 Projects
 ⭐ dsa-java — DSA in Java (practice)  
