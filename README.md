@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hi, I’m Nandu
 
-<!--
-**nanduprasad99/nanduprasad99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔹 Backend Developer (Java & Spring Boot) | CDAC PG-DAC  
+🔹 Building REST APIs, solving DSA problems, and improving fundamentals  
+🔹 Currently focused on backend systems & Java core
 
-Here are some ideas to get you started:
+## 🛠 Skills
+- **Languages:** Java
+- **Frameworks:** Spring Boot, JPA
+- **Databases:** MySQL / H2
+- **Tools:** Git, VS Code / IntelliJ
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projects
+⭐ dsa-java — DSA in Java (practice)  
+⭐ core-java-practice — Java fundamentals  
+⭐ springboot-backend-project — Spring Boot backend
+
+## 📫 Contact
+🔗 LinkedIn: https://linkedin.com/in/nandu-prasad-98a32b155
