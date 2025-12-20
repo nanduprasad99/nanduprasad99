@@ -10,7 +10,7 @@
 - **Databases:** MySQL 
 - **Tools:** Git, VS Code / Ecplise
 
-## 📌 Projects
+## 📌 
 ⭐ dsa-java — DSA in Java (practice)  
 ⭐ core-java-practice — Java fundamentals  
 ⭐ springboot-backend-project — Spring Boot backend
